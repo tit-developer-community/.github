@@ -89,6 +89,12 @@ Joining TDC is simple!
 
 ---
 
+## Projects & Contributions 💻
+TDC members regularly contribute to open-source and in-house projects.  
+You can explore community projects, clone repositories, fix issues, and push improvements through pull requests.  
+
+----
+
 ## 🧭 Code of Conduct 🤝
 
 We believe in **respect, inclusivity, and teamwork**.  
@@ -115,6 +121,3 @@ Together, we learn. Together, we build. Together, we grow. 🌱💙
 **© TIT Developers Community (TDC)**  
 _Powered by passion. Driven by learning._ 🚀
 
-## Projects & Contributions 💻
-TDC members regularly contribute to open-source and in-house projects.  
-You can explore community projects, clone repositories, fix issues, and push improvements through pull requests.  
